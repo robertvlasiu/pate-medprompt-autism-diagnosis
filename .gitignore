@@ -1,0 +1,9 @@
+# Large MedQA extract (obtain from Google Drive; see README)
+code/datasets/data_clean/
+datasets/data_clean/
+.env
+
+# Python / local artifacts
+__pycache__/
+*.py[cod]
+code/artifacts/*.joblib

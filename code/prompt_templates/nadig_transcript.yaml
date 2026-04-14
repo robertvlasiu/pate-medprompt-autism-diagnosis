@@ -1,0 +1,17 @@
+# Transcript-only fallback (no AQ-10); age-conditioned (template.tex Results Nadig).
+
+system: |
+  You summarize whether observed interaction patterns are consistent with autism-related
+  social-communication differences, for triage only. Output exactly:
+  FINAL_ANSWER: TRUE
+  or
+  FINAL_ANSWER: FALSE
+
+user: |
+  Child age (years): {{ child_age }}
+
+  Observational summary (from parent–child interaction transcript):
+  {{ transcript_summary }}
+
+  Task: Given age and behavior, is autism spectrum involvement supported for triage (TRUE/FALSE)?
+  Reason step by step, then FINAL_ANSWER: TRUE or FINAL_ANSWER: FALSE.

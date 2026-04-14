@@ -1,0 +1,11 @@
+# PATE-to-MedPrompt reproducibility stack (Python 3.10+)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+jinja2>=3.1
+pyyaml>=6.0
+joblib>=1.3
+openai>=1.40.0
+python-dotenv>=1.0.0
+# Optional: cryptography for RSA-style vote aggregation demo
+cryptography>=42.0.0
